@@ -19,7 +19,9 @@ Les périmètres ont été définis par les pôles de donnée et son disponibles
 ### Quel est le lien entre l’entrepôt EaSy Data et la plateforme nationale fédérée des données de recherche ?
 L’entrepôt EaSy Data est l’entrepôt thématique national pour les domaines Système Terre et Environnement. La plateforme nationale accueille, quant à elle,  les données de recherche de tous les domaines qui n’ont pas leur place dans les centres de données ou les entrepôts thématiques. 
 
-## Principes FAIR
+## Principes FAIR 
+<img width="208" alt="image" src="https://github.com/EasyDataRepository/EaSy-Data-Documentation/assets/171562715/88b87d71-4e7b-4b5d-8157-a38bc798aa71">
+
 ### Le principe Findable a pour objectif de faciliter la découverte des données par les humains et les systèmes informatiques et requiert une description et une indexation des données et des métadonnées (Tout ce qui sert à décrire et caractériser une donnée, comme son titre, le nom de ses auteurs, sa taille, son format ou la date de sa création).
 
 * F1: Les données et les métadonnées sont identifiées par un identifiant global unique et pérenne (PID) => Dans EaSy Data, un DOI est attrivué pour chaque JDD déposé dans l'entrepot et validé par les modérateurs.
@@ -44,7 +46,7 @@ L’entrepôt EaSy Data est l’entrepôt thématique national pour les domaines
 
 * I1: Les données et les métadonnées utilisent un langage formel, accessible, partagé et largement applicable pour la représentation des connaissances (vocabulaire controlé). Afin que les données restent automatiquement accessibles et compréhensibles, leur description doit suivre un vocabulaire contrôlé et un modèle de représentation servant à le structurer.Cela fournit des ressources compréhensibles par les humains et par les machines. L'échange de données peut ainsi se faire automatiquement d'un système à l'autre => Plusieurs éléments de métadonnées permettant de décrire les données  (ex : Thématiques et mots clés) utilisent des thesaurus qui sont exposés selon différents formats du web sémantique (rdf-ttl, rdf/XML, JSON-LD) et accessibles via un serveur de registre ([LD Registry](https://terra-vocabulary.org/ncl/DataTerraRepositoryFairIncubator/)) ou un catalogue d'artefacts sémantiques ([EarthPortal](https://earthportal.eu)). De plus, les métadonnées respectent le schéma de la norme ISO19115-3 qui spécifie l’utilisation de [listes de code](https://standards.iso.org/iso/19115/resources/Codelists/cat/) pour définir certains éléments (rôle, représentation spatiale, …).
 
-* I2: Les données et les métadonnées utilisent des vocabulaires qui respectent les principes FAIR. Il s'agit de vocabulaires contrôlés dont on peut retrouver la documentation grâce à un PID. Il doit être documenté (décrit par des métadonnées) et lisible par les machines => Les vocabulaires utilisés dans l’entrepôt EaSy Data sont documentés par des métadonnées et lisibles par des machines. De plus, ils sont mis à disposition dans un catalogue d'artefacts sémantiques : le [EarthPortal](https://earthportal.eu). 
+* I2: Les données et les métadonnées utilisent des vocabulaires qui respectent les principes FAIR. Il s'agit de vocabulaires contrôlés dont on peut retrouver la documentation grâce à un PID. Il doit être documenté (décrit par des métadonnées) et lisible par les machines => Les vocabulaires utilisés dans l’entrepôt EaSy Data sont documentés par des métadonnées et lisibles par des machines. De plus, ils sont partagés dans un catalogue d'artefacts sémantiques : le [EarthPortal](https://earthportal.eu). 
 
 * I3 Les données et les métadonnées incluent des liens vers d’autres (méta)données => Dans l’entrepôt EaSy Data, il est possible de faire référence à d’autres métadonnées ou données via les ressources associées
   
