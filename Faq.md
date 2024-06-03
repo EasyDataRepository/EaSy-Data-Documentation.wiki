@@ -43,6 +43,6 @@ Lors de la première connexion, vous devrez valider la demande d'inscription.
 ### Lorsque j’ai terminé mon dépôt, est-ce qu’un DOI est attribué au(x) jeu(x) de données ? 
 Il faut d’abord que le modérateur vérifie que le dépôt répond aux critères de qualité. C’est lui qui valide définitivement le dépôt et déclenche l’attribution du DOI. 
 
-## Si on crée dans le temps plusieurs versions du produit déposé, faudra-t-il un nouveau DOI par version ou le DOI restera-t-il le même depuis la version 0 ?
+### Si on crée dans le temps plusieurs versions du produit déposé, faudra-t-il un nouveau DOI par version ou le DOI restera-t-il le même depuis la version 0 ?
 * Dans la première version de l'entrepôt, il n'y a pas de gestion de version (donc il y aura un DOI par jeu de données).
 * Dans une version future, nous souhaitons mettre cela en place ce qu'on appelle les fragments (suffixes derrière le DOI) afin d'identifier la filiation entre les différentes versions d'un même jeu de données.  Donc même DOI mais avec fragment différents. Seule la dernière version du jeu de données serait visible dans le catalogue de l'entrepôt (mais les versions plus anciennes resteraient bien évidemment accessibles).
