@@ -62,7 +62,7 @@ Après sélection des concepts, EaSy Data les ajoute aux mots clés déjà saisi
 ![image](https://github.com/user-attachments/assets/9cc28f1b-ce02-479f-90cb-2f5c30a6b382)
 
 
-A ce jour, EaSy Data utilise certains vocabulaires présents dans l'EarthPortal qui ont été explicitement définis. Dans la prochaine version, il est prévu qu'EaSy Data se connecte a tous les vocabulaires présents dans l'EarthPortal (filtré par la thématique), ce qui offrira des possibilités encore plus importantes. Je vous suggère donc de déposer le vocabulaire d'EPOS MSL dans l'EarthPortal (Guillaume en copie peut vous accompagner pour le faire si besoin), afin qu'EaSy Data puisse proposer les concepts présents dans ce vocabulaire lors de la prochaine mise à jour.
+A ce jour, EaSy Data utilise certains vocabulaires présents dans l'EarthPortal qui ont été explicitement définis. Dans la prochaine version, il est prévu qu'EaSy Data se connecte a tous les vocabulaires présents dans l'EarthPortal (filtré par la thématique), ce qui offrira des possibilités encore plus importantes.
 
 
 
