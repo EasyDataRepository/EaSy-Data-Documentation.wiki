@@ -43,7 +43,14 @@ _Exemples_ :
 ## Processus de publication
 <img width="845" alt="image" src="https://github.com/EasyDataRepository/EaSy-Data-Documentation/assets/171562715/4c742175-803a-4568-9177-0f6129ae5cee">
 
-## Ajouter des mots clés
+## S'inscrire / Se connecter
+
+## Créer un nouveau dépôt
+
+## Ajouter un Jeu de données au dépôt
+
+
+### Ajouter des mots clés
 Par défaut, EaSy Data propose des mots clés issus d'un vocabulaire défini par les experts thématiques des poles de données. Une évolution permet maintenant à EaSy Data de proposer d'autres vocabulaires, grâce à la connexion avec l'
 <img width="153" alt="image" src="https://github.com/user-attachments/assets/ee047e6e-5d9b-43aa-ba44-a71a7935924d">
 
