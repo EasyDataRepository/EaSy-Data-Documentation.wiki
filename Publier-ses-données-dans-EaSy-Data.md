@@ -40,10 +40,25 @@ _Exemples_ :
 ## Interface utilisateur
 <img width="922" alt="image" src="https://github.com/EasyDataRepository/EaSy-Data-Documentation/assets/171562715/60471aa8-bb12-44ca-92e2-0cd73a4bcfdf">
 
+### Niveaux de granularité
+<img width="1294" alt="image" src="https://github.com/user-attachments/assets/d3537384-4b0b-4c4e-8119-b2c6021d560e">
+
+
 ## Processus de publication
 <img width="845" alt="image" src="https://github.com/EasyDataRepository/EaSy-Data-Documentation/assets/171562715/4c742175-803a-4568-9177-0f6129ae5cee">
 
 ## S'inscrire / Se connecter
+<img width="704" alt="image" src="https://github.com/user-attachments/assets/0cbc5c23-5f03-4ae5-8275-4704fd5ef4c9">
+
+<img width="429" alt="image" src="https://github.com/user-attachments/assets/79b01008-375d-43e1-b360-f3b50140a67b">
+
+Pour vous connecter à l’entrepôt EaSy Data, cliquez sur « Déposer des données »
+Une nouvelle fenêtre s’ouvre pour que vous puissiez vous enregistrer et/ou vous identifier. Vous avez trois possibilités :
+- Utiliser un mail et un mot de passe
+- Utiliser un ORCID
+- Utiliser Renater/Edugain
+
+Lors de votre première connexion, vous devez créer un compte sur le système d’identification fourni par la plateforme
 
 ## Créer un nouveau dépôt
 
