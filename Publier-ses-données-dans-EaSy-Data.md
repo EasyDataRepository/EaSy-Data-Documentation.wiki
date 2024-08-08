@@ -47,7 +47,7 @@ _Exemples_ :
 Par défaut, EaSy Data propose des mots clés issus d'un vocabulaire défini par les experts thématiques des poles de données. Une évolution permet maintenant à EaSy Data de proposer d'autres vocabulaires, grâce à la connexion avec l'
 <img width="153" alt="image" src="https://github.com/user-attachments/assets/ee047e6e-5d9b-43aa-ba44-a71a7935924d">
 
-EaSy Data interagit avec l'[https://earthportal.eu](https://earthportal.eu) pour proposer de nouveaux mots clés basés sur l'abstract saisi. Les captures d'écran ci-dessous montre un exemple de cette évolution avec un Jeu de données de la thématique Atmosphere :
+EaSy Data interagit avec l'[earthportal](https://earthportal.eu) pour proposer de nouveaux mots clés basés sur l'abstract saisi. Les captures d'écran ci-dessous montre un exemple de cette évolution avec un Jeu de données de la thématique Atmosphere :
 ![image](https://github.com/user-attachments/assets/41481725-0ed5-466f-8e72-f0330505c408)
 
 L'abstract est saisi, une suggestion de mots clés additionnels est proposé :
