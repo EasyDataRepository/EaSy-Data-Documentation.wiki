@@ -43,7 +43,26 @@ _Exemples_ :
 ## Processus de publication
 <img width="845" alt="image" src="https://github.com/EasyDataRepository/EaSy-Data-Documentation/assets/171562715/4c742175-803a-4568-9177-0f6129ae5cee">
 
+## Ajouter des mots clés
+Par défaut, EaSy Data propose des mots clés issus d'un vocabulaire défini par les experts thématiques des poles de données. Une évolution permet maintenant à EaSy Data de proposer d'autres vocabulaires, grâce à la connexion avec l'
+<img width="153" alt="image" src="https://github.com/user-attachments/assets/ee047e6e-5d9b-43aa-ba44-a71a7935924d">
 
+EaSy Data interagit avec l'[https://earthportal.eu](https://earthportal.eu) pour proposer de nouveaux mots clés basés sur l'abstract saisi. Les captures d'écran ci-dessous montre un exemple de cette évolution avec un Jeu de données de la thématique Atmosphere :
+![image](https://github.com/user-attachments/assets/41481725-0ed5-466f-8e72-f0330505c408)
+
+L'abstract est saisi, une suggestion de mots clés additionnels est proposé :
+![image](https://github.com/user-attachments/assets/83e9ed20-096d-4dcb-ae9e-39b49640cec5)
+
+
+Ces mots clés proviennent de différents vocabulaires présents dans l'EarthPortal. La sélection des vocabulaires est effectuée en fonction de la thématique (ici Atmosphere)
+![image](https://github.com/user-attachments/assets/ac284bac-e9d5-4e90-b67c-bec42d816ed4)
+
+
+Après sélection des concepts, EaSy Data les ajoute aux mots clés déjà saisis, dans une couleur différente pour les distinguer.
+![image](https://github.com/user-attachments/assets/9cc28f1b-ce02-479f-90cb-2f5c30a6b382)
+
+
+A ce jour, EaSy Data utilise certains vocabulaires présents dans l'EarthPortal qui ont été explicitement définis. Dans la prochaine version, il est prévu qu'EaSy Data se connecte a tous les vocabulaires présents dans l'EarthPortal (filtré par la thématique), ce qui offrira des possibilités encore plus importantes. Je vous suggère donc de déposer le vocabulaire d'EPOS MSL dans l'EarthPortal (Guillaume en copie peut vous accompagner pour le faire si besoin), afin qu'EaSy Data puisse proposer les concepts présents dans ce vocabulaire lors de la prochaine mise à jour.
 
 
 
