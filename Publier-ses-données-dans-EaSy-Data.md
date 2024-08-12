@@ -1,5 +1,18 @@
 # Généralités
 
+## Contacts
+**Pour toute question concernant un dépôt de jeu de données, vous pouvez contacter :** 
+* Pole Theia (Surface continentale) : [Contact Théia](mailto:theia-moderation@data-terra.org)
+* Pôle Aeris (Atmosphère) : [Contact Aeris](moderation-easydata@aeris-data.fr)
+* Pôle FormaTerre (Terre solide) : [Contact FormaTerre](mailto:formaterre-moderation-easydata@data-terra.org)
+* Pôle Odatis (Océan) : [Contact Odatis](mailto:contact@odatis-ocean.fr)
+
+**Pour toute question technique, à propos de l'interface, vous pouvez contacter :**
+* [Contact technique EaSy Data](mailto:entrepot@data-terra.org)
+
+**Pour toute autre question (présentation d'EaSy Data, collaboration,...), vous pouvez contacter :** 
+* [Cheffes de projet d'EaSy Data](mailto:entrepot@data-terra.org)
+
 ## Périmètre de l'entrepot
 
 * **Qui peut déposer ?**
@@ -34,8 +47,55 @@ _Exemples_ :
 
 
 ### Pôle Aeris : données atmosphériques
-### Pôle Formater : données de la thématique terre solide
+
+**Dépôt accepté dans EaSyData**:
+Données de longue traîne : des données issues de recherche de durée finie (projets ou publications) dont l’acquisition/l’élaboration, la préservation et la diffusion ne sont pas organisées de façon pérenne ou communautaire, ou de données dites « orphelines », au sens où elles ne bénéficient pas d’un service d’entrepôt de données susceptibles de les préserver et de les rendre accessibles à la communauté scientifique.
+_Exemples :_ 	
+Vous avez besoin rapidement d’un DOI sur un jeu de donnée pour publier.  Des données anciennes du domaine atmosphère trainent sur un vieil ordinateur, dans votre bureau.
+
+**Dépôt non accepté dans EaSyData**: 
+Pour tous les autres cas, en particulier si vous souhaitez faire une demande de service associé aux données, vous devez répondre à l’appel à projet permanent AERIS (https://www.aeris-data.fr/aap/) ou contacter le bureau qui vous orientera rapidement (contact@aeris-data.fr)
+
+
+### Pôle FormaTerre : données de la Terre Solide
+**Dépôt accepté dans EaSyData**
+
+_Exemples_ : 
+* Sismologie
+* * Jeux de données sismologiques transformées
+* * Collection de données incluant des données d’entrepôts de données d’observation différents
+* * Modèle tomographique (après avis CES)
+* * Catalogue sismicité (si hors périmètre SNO Renass)
+* * Carte d’intensité macrosismique (si hors périmètre SNO BCSF)
+
+* Gravimétrie
+* * Jeux de données de cartographie terrestre obtenues avec des gravimètres relatifs à ressort non rattachées à une station absolue
+* * Jeux de données de cartographie aéroportées (après discussion BGI)
+
+**Dépôt non accepté dans EaSyData**: 
+
+* Géodésie :
+* * Données GNSS (GPSmob) => Entrepôts de données d’observation de Résif
+
+* Déformations du sol :
+* * Entrepôts de données d’observation du « CDOS Déformations du sol »
+
+* Gravimétrie :
+* * Jeux de données de cartographie marine => BGI et IFREMER/SISMER
+* * Jeux de données obtenues avec des gravimètres absolus => SNO Gravimétrie… 
+* * Jeux de données satellitaires
+
+
+
+
 ### Pole Odatis : Données marines
+
+* Les dépôts de la communauté Océan acceptés dans EaSy Data ne concernent que des jeux de données ayant été produits dans un contexte inter-disciplinaires, mutualisés avec une autre communauté du Système Terre.
+
+* Pour tout autre dépôt, merci de vous rapprocher des équipes en charge de l’entrepôt de données Seanoe : https://www.seanoe.org/ et du pôle de données ODATIS : contact@odatis-ocean.fr 
+
+
+
 
 ## Interface utilisateur
 <img width="922" alt="interface user" src="https://github.com/EasyDataRepository/EaSy-Data-Documentation/assets/171562715/60471aa8-bb12-44ca-92e2-0cd73a4bcfdf">
@@ -357,6 +417,12 @@ Depuis l’onglet « Mes jeux de données », cliquer sur le bouton Publier.
 Un modérateur va examiner votre dépôt,  vous demander des compléments ou des corrections si besoin, puis attribuer un DOI à votre jeu de données et le publier s’il respecte les conditions de l’entrepôt
 
 _Attention, il n’est plus possible de modifier ou supprimer un jeu de données, ni ses métadonnées associées une fois qu’il a été publié ! Si nécessaire, une demande pourra être transmise au modérateur en charge de la publication._
+
+**Pour toute question concernant la modération d'un jeu de données dont vous avez demandé la publication, vous pouvez contacter :
+* Pole Theia (Surface continentale) : [Modération Théia](mailto:theia-moderation@data-terra.org)
+* Pôle Aeris (Atmosphère) : [Modération Aeris](moderation-easydata@aeris-data.fr)
+* Pôle FormaTerre (Terre solide) : [Modération FormaTerre](mailto:formaterre-moderation-easydata@data-terra.org)
+**
 
 ### DOI attribué au JDD
 
