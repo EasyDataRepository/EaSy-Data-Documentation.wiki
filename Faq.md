@@ -71,13 +71,13 @@ L’entrepôt EaSy Data est l’entrepôt thématique national pour les domaines
 Le référent n’est pas forcément un scientifique. Il fait le lien entre les chefs de projet/administrateurs d'EaSy Data et les communautés, trouve et forme les modérateurs, accompagne les déposants si nécessaire et propose des améliorations dans leurs pratiques. Chaque communauté identifie et nomme ses référents, qui peuvent être également modérateurs. Pour connaître les référents de votre communauté ou vous porter volontaire, adressez-vous à votre pôle de données.
 
 ### Qui sont les modérateurs et quel est leur rôle ?
-C’est un scientifique identifié par un référent de la communauté. Il est en charge de l’analyse des propositions de dépôts, notamment leur adéquation au périmètre de l’entrepôt et l'adéquation avec le schéma de métadonnées dans son domaine de compétences. Après dépôt par le déposant, le modérateur s’assure de la qualité des métadonnées, contenus et formats et, si besoin, entreprend un échange avec le déposant pour arriver à un versement optimal en qualité. Lorsque le dépôt est bien renseigné et de qualité, le modérateur le valide pour que le DOI soit attribué et le dépôt puisse être visible. Il peut être également référent. Pour connaître le/les modérateur/s de votre domaine ou vous porter volontaire, vous pouvez contacter : 
+C’est un scientifique identifié par un référent de la communauté. Il est en charge de l’analyse des propositions de dépôts, notamment leur adéquation au périmètre de l’entrepôt et l'adéquation avec le schéma de métadonnées dans son domaine de compétences. Après dépôt par le déposant, le modérateur s’assure de la qualité des métadonnées, contenus et formats et, si besoin, entreprend un échange avec le déposant pour arriver à un versement optimal en qualité. Lorsque le dépôt est bien renseigné et de qualité, le modérateur le valide pour que le DOI soit attribué et le dépôt puisse être visible. Il peut être également référent. Pour toute question concernant l'aide au dépot d'un jeu de données ou la modération d'un JDD déjà déposé, vous pouvez contacter : 
 * [Modération Aeris](moderation-easydata@aeris-data.fr)
 * [Modération Theia](theia-moderation@data-terra.org) 
 * [Modération FormaTerre](formaterre-moderation-easydata@data-terra.org )
 
-### A qui et comment puis-je faire part de problèmes, suggestions, questions sur l’entrepôt ?
-Adressez-vous à l’équipe projet via ce mail : entrepot@data-terra.org
+### A qui et comment puis-je faire part de problèmes techniques, suggestions d'améliorations, questions sur l’entrepôt ?
+Si votre question concerne tout autre sujet que la modération d'un jeu de données que vous avez déposé ou une aide au dépôt (cf partie précédente), vous pouvez vous adresser à l’équipe projet via ce mail : entrepot@data-terra.org.
 
 ## Comptes et identifiants
 
