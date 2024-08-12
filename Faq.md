@@ -4,7 +4,7 @@
 L’entrepôt accueille des données géo-référencées des domaines Système Terre et Environnement.  Il peut s’agir de données de recherche liées à des projets (Ex: le projet [FAIR EASE](https://fairease.eu)), ou des données de longue traîne, issues du traitement de données brutes, de simulations, de modélisations, en vue de publication.
 
 ### Comment puis-je savoir si mon dataset entre dans le périmètre de l’entrepôt ?
-Les périmètres ont été définis par les pôles de donnée et son disponibles dans le [guide de l'utilisateur](https://github.com/user-attachments/files/15533266/GuideUser_EaSyData_V2023.pdf). Si toutefois, vous avez un doute, vous pouvez contacter les équipes de modération aux adresses suivantes : 
+Les périmètres ont été définis par les pôles de donnée et son disponibles dans le [guide de l'utilisateur](https://github.com/EasyDataRepository/EaSy-Data-Documentation/wiki/Publier-ses-donn%C3%A9es-dans-EaSy-Data). Si toutefois, vous avez un doute, vous pouvez contacter les équipes de modération aux adresses suivantes : 
 * Theia : theia-moderation@data-terra.org
 * Formater : formaterre-moderation-easydata@data-terra.org
 * Aeris : moderation-easydata@aeris-data.fr
