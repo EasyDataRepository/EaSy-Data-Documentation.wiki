@@ -268,7 +268,7 @@ En effet, c’est sur ces termes que l’interface de recherche va se baser pour
 Si les termes utilisés pour décrire les données de même type sont communs à l’ensemble de la communauté et associés à une définition accessible en ligne, alors cela facilite non seulement leur découverte et accès par des chercheurs mais également leur indexation et leur interopérabilité avec d’autres catalogues ou systèmes de traitement de données._
 
 ### Déposer un plusieurs fichiers associés au JDD
-Le chercheur est le plus à même de définir le niveau de granularité souhaité. Il est donc possible de déposer plusieurs fichiers ou un seul fichier zip, qui doit obligatoirement contenir un fichier texte readme détaillant le contenu du zip: arborescence, type de données, formats.
+Le chercheur est le plus à même de définir le niveau de granularité souhaité. Il est donc possible de déposer plusieurs fichiers ou un seul fichier zip. Dans ce cas, un fichier texte readme détaillant le contenu du zip (arborescence, type de données, formats,...) doit être fourni avec le dépot du JDD.
 
 ![image](https://github.com/user-attachments/assets/1b0a3f42-13cc-40b2-9858-e8123707a52b)
 
