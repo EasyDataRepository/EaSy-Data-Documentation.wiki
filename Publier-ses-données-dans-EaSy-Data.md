@@ -349,6 +349,7 @@ _A savoir : Les jeux de données sources ou associés et les documents pouvant d
 ### Informations de contact
 
 **Obligation de renseigner a minima un point de contact et un auteur par jeu de données.**
+_A savoir :Si le point de contact souhaite apparaitre dans la citation, alors il doit également être renseigner en tant qu'auteur du jeu de données
 
 <img width="481" alt="image" src="https://github.com/user-attachments/assets/1a8cdca0-1b50-40b4-b2d8-9f4529d3a59b">
 
