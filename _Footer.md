@@ -147,7 +147,7 @@ In all cases, and as much as possible / feasible, it is recommended to :
 
 ### What kind of information may not be accepted?
 
-* source code : best practice consists in placing software / code onto a code forge (e.g. GitLab, GitHub). Snapshots of the code by [Software Heritage](https://www.softwareheritage.org/?lang=fr) may be referenced, to ensure consistency of the version of the code associated with your dataset. This information can be provided in the "Resources" attached to the Dataset. See example [here](https://archive.softwareheritage.org/swh:1:dir:53d6328db7d35b348666768dfd31bec3ebe99c21).
+* source code : best practice consists in placing software / code onto a code forge (e.g. GitLab, GitHub). Snapshots of the code by [Software Heritage](https://www.softwareheritage.org/?lang=fr) may be referenced, to ensure consistency of the version of the code associated with your dataset. The software ID information provided by Software Heritage (SWHID) can be provided in the "Resources" attached to the Dataset, under the "Code source en acces ouvert" category. See example [here](https://archive.softwareheritage.org/swh:1:dir:53d6328db7d35b348666768dfd31bec3ebe99c21).
 
 * executable code : for security reasons, executable code is not allowed.
 
