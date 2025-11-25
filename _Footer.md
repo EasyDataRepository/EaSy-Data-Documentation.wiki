@@ -183,3 +183,7 @@ Learn more about the CSW standard : https://georezo.net/wiki/main/standards/csw
 * Discoverability : favor rich metadata
 * Trackability : EaSY data provides a DOI for every dataset, which allows for producers / authors to be credited.  
 * Reproductibility : add MWE
+
+### TODO
+* add example of text to send to journal for DOI
+* how to include proprietary information into TIFF metadata + MWE with Gdal
