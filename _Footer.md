@@ -2,24 +2,24 @@
 
 
 
-EaSY Data - FormaTerre
+EaSy Data - FormaTerre
 
 # Frequently Asked Questions (FAQ)
 
-### What is EaSY Data?
+### What is EaSy Data?
 
-EaSY Data is the "Earth System Data Repository", the national-level reference repository for Earth System and Environment (https://cat.opidor.fr/index.php/EaSy_Data).
+EaSy Data is the "Earth System Data Repository", the national-level reference repository for Earth System and Environment (https://cat.opidor.fr/index.php/EaSy_Data).
 
 
-### Why should I upload my data on EaSY Data?
+### Why should I upload my data on EaSy Data?
 
-EaSY Data delivers DOIs (Digital Object Identifiers), which facilitates trackability of authorship of datasets.
+EaSy Data delivers DOIs (Digital Object Identifiers), which facilitates tracability of authorship of datasets.
 
-Datasets uploaded on EaSY Data will be harvested by the national-level science repository https://recherche.data.gouv.fr/fr.
+Datasets uploaded on EaSy Data will be harvested by the national-level science repository https://recherche.data.gouv.fr/fr.
 
-EaSY Data has been developed to host datasets produced by researchers, to help them comply with Open Science principles: on EaSY Data, the datasets are Findable, Accessible, Interoperable and Reproductible (FAIR).
+EaSy Data has been developed to host datasets produced by researchers, to help them comply with Open Science principles: on EaSy Data, the datasets are Findable, Accessible, Interoperable and Reproductible (FAIR).
 
-Uploading your dataset on EaSY Data complies with the principles of Open Science, which is increasingly asked by scientific journals for publications.
+Uploading your dataset on EaSy Data complies with the principles of Open Science, which is increasingly asked by scientific journals for publications.
 
 For example, see the [American Geophysical Union recommendations](https://www.agu.org/publications/authors/journals/data-software-for-authors):
 
@@ -27,9 +27,9 @@ For example, see the [American Geophysical Union recommendations](https://www.ag
 
 ### Why not use another repository?
 
-Of course, you are free to upload your dataset on any other repository! However, keep in mind that these datasets will not necessarily be *discoverable* by other researchers. Getting a DOI is not a garantee for that. To facilitate discoverability, it is preferable to upload your dataset on a repository developed by a research community that understands the needs of researchers, and develops tools that facilitate searching and downloading datasets, which is the goal of EaSY Data. To achieve this goal, some work is required to comply with minimal principals, including adding *standardized metadata* to your dataset. For instance, when you connect on EaSY Data, you can make a *geographic search*, which requires that a geographic bounding box is attached to every dataset. It is the role of EaSY Data moderators to provide guidance to authors on how to fill these metadata, and hence participate to this collective effort.
+Of course, you are free to upload your dataset on any other repository! However, keep in mind that these datasets will not necessarily be *discoverable* by other researchers. Getting a DOI is not a garantee for that. To facilitate discoverability, it is preferable to upload your dataset on a repository developed by a research community that understands the needs of researchers, and develops tools that facilitate searching and downloading datasets, which is the goal of EaSy Data. To achieve this goal, some work is required to comply with minimal principals, including adding *standardized metadata* to your dataset. For instance, when you connect on EaSy Data, you can make a *geographic search*, which requires that a geographic bounding box is attached to every dataset. It is the role of EaSy Data moderators to provide guidance to authors on how to fill these metadata, and hence participate to this collective effort.
 
-### What are the cases where I should not upload my data on EaSY Data?
+### What are the cases where I should not upload my data on EaSy Data?
 
 * Already existing specialized repository
 
@@ -37,25 +37,25 @@ If an already existing specialized repository exists for your data, it is prefer
 
 * Non-georeferenced data
 
-EaSY Data requires that all datasets are georeferenced. If your dataset cannot be ascribed geographic coordinates, or at least a geographic bounding box, then EaSY Data is not adapted to your need.
+EaSy Data requires that all datasets are georeferenced. If your dataset cannot be ascribed geographic coordinates, or at least a geographic bounding box, then EaSy Data is not adapted to your need.
 
 
-### What is the relationship between EaSY Data and FormaTerre?
+### What is the relationship between EaSy Data and FormaTerre?
 
-EaSY Data has been developed by Data Terra, the french national Research Infrastructure (RI) for Earth System and Environment. Data Terra is divided into 5 "data and service hubs":
+EaSy Data has been developed by Data Terra, the french national Research Infrastructure (RI) for Earth System and Environment. Data Terra is divided into 5 "data and service hubs":
 * Odatis : Ocean
 * AERIS : Atmosphere
 * PNDB : Biodiversity
 * Theia : Continental Surfaces
 * FormaTerre : Solid Earth
 
-Depending on your scientific domain, you may be more connected to one of these data hubs. When you upload data on EaSY data, it is preferable to designate which data hub you are more accointed to (where?): this way, the EaSY Data is more likely to assign a moderator that is more familiar with your data and common practices in your domain.
+Depending on your scientific domain, you may be more connected to one of these data hubs. When you upload data on EaSy data, it is preferable to designate which data hub you are more accointed to (where?): this way, the EaSy Data is more likely to assign a moderator that is more familiar with your data and common practices in your domain.
 
 FormaTerre is responsible for moderating datasets in the field of Solid Earth, including seismology, satellite geodesy, magnetotellurics, geochemistry.
 
 ### Dataset VS Deposit : how should I organize my files?
 
-Content uploaded on EaSY Data is organized in two levels:
+Content uploaded on EaSy Data is organized in two levels:
 * "Repository" : this can be interpreted as a "folder" or a "directory", which may contain one or several "Datasets". Its description can be minimal, and should remain "high-level". It can be updated at any time.
 *  "Dataset" : this is a sub-folder, where your data files are be actually stored. Its desription should be rich, to facilitate discovery and re-usability. After attribution of a DOI, its content will be frozen.
 
@@ -83,7 +83,7 @@ Repository
 
 ### What is the process to get a DOI?
 
-On EaSY Data, a Digital Object Identifiers(DOI) is attached to the "Dataset" level, not to the "Repository". Ater a DOI has been attributed to a Dataset, its content is frozen, and cannot be changed.
+On EaSy Data, a Digital Object Identifiers(DOI) is attached to the "Dataset" level, not to the "Repository". Ater a DOI has been attributed to a Dataset, its content is frozen, and cannot be changed.
 
 After a Dataset has been created, you can add a new Dataset to an already existing repository. If you do that, then you may need to update the description of the "Repository": that is why the "Repository" should not be frozen.
 
