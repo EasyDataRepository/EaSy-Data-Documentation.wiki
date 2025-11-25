@@ -152,7 +152,7 @@ In all cases, and as much as possible / feasible, it is recommended to :
 * executable code : for security reasons, executable code is not allowed.
 
 ### Is there a limit to the file size?
-
+* The size of a file must not exceed 5GB
 
 
 ### How do I credit contributors of the dataset?
