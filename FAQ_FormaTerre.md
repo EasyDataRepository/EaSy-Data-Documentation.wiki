@@ -55,7 +55,7 @@ Depending on your scientific domain, you may be more connected to one of these d
 
 FormaTerre is responsible for moderating datasets in the field of Solid Earth, including seismology, satellite data, magnetotellurics, geochemistry.
 
-## Dataset VS Deposit : how should I organize my files?
+## Dataset VS Repository : how should I organize my files?
 
 Content uploaded on EaSy Data is organized in two levels:
 * "Repository" : this can be interpreted as a "folder" or a "directory", which may contain one or several "Datasets". Its description can be minimal, and should remain "high-level". It can be updated at any time.
