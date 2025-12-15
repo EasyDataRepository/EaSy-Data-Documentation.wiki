@@ -66,7 +66,7 @@ Visual example:
 ```
 Repository
 │
-└─── Dataset #1
+└─── Dataset #1 -> DOI 1
 │   │───Readme.txt
 │	│───Data file #1
 │	└───Data file #2
@@ -74,11 +74,11 @@ Repository
 │	.
 │	└───Data file #n
 |
-└─── Dataset #2
+└─── Dataset #2 -> DOI 2
 .
 .
 .
-└─── Dataset #n-> DOI n
+└─── Dataset #n -> DOI n
 
 ```
 
