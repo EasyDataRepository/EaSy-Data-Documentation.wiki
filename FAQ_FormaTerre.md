@@ -84,7 +84,7 @@ Repository
 
 ## What is a Resource and where to declare it?
 
-A Resource refers to a web site, a source code, a publication, ... which carries relevant information about a Dataset. **It has to be declared at the DataSet** level, not at the Repository level.
+A Resource refers to a web site, a source code, a publication ..., which carries relevant information about a Dataset. **It has to be declared at the DataSet level**, not at the Repository level.
 
 Updated visual example:
 
