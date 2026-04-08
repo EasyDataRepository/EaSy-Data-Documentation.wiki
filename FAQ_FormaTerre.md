@@ -82,6 +82,9 @@ Repository
 
 ```
 
+## What is a Resource and where to declare it?
+
+A Resource refers to a web site, a source code, a publication, ... which carries relevant information about a Dataset. **It has to be declared at the DataSet** level, not at the Repository level.
 
 ## How can I publish a dataset associated with a paper, and get a DOI for this dataset?
 
