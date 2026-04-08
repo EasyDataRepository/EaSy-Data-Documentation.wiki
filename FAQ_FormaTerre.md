@@ -100,14 +100,23 @@ Repository
 │	└───Data file #n
 │   -> Resource #1 of Dataset #1
 │   -> Resource #2 of Dataset #1
+|   .
+|   .
+|   -> Resource #r1 of Dataset #1
 |
 └─── Dataset #2 -> DOI 2
 │   -> Resource #1 of Dataset #2
+|   .
+|   . 
+|   -> Resource #r2 of Dataset #2
 .
 .
 .
 └─── Dataset #n -> DOI n
 │   -> Resource #1 of Dataset #n
+|   .
+|   . 
+|   -> Resource #rn of Dataset #1
 
 ```
 
