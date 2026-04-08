@@ -86,6 +86,31 @@ Repository
 
 A Resource refers to a web site, a source code, a publication, ... which carries relevant information about a Dataset. **It has to be declared at the DataSet** level, not at the Repository level.
 
+Updated visual example:
+
+```
+Repository
+│
+└─── Dataset #1 -> DOI 1
+│   │───Readme.txt
+│	│───Data file #1
+│	└───Data file #2
+│	.
+│	.
+│	└───Data file #n
+│   -> Resource #1 of Dataset #1
+│   -> Resource #2 of Dataset #1
+|
+└─── Dataset #2 -> DOI 2
+│   -> Resource #1 of Dataset #2
+.
+.
+.
+└─── Dataset #n -> DOI n
+│   -> Resource #1 of Dataset #n
+
+```
+
 ## How can I publish a dataset associated with a paper, and get a DOI for this dataset?
 
 First, an important point should be made: on EaSy Data, a Digital Object Identifiers(DOI) is attached to the "Dataset" level, not to the "Repository". After a DOI has been attributed to a Dataset, its content is frozen, and cannot be changed. It is thus recommended to ask for attribution of an EaSY Data DOI *after* your paper is published. This requirement is not mandatory, but it facilitates cross-referencing of your paper and your dataset (you will be able to add the DOI of your paper to the "*Resources*" associated to your dataset, hence increase the visibility of your paper).
